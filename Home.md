@@ -4,6 +4,8 @@ The game isn't huge or complex by any means, but may not be entirely clear to ne
 
 These are links to the most important pages:
 * [[Gameplay Overview|Gameplay-Overview]]
+* [[Game Variants|Game-Variant]]
+* [["Onboard" vs "Offboard"|Onboard-vs-Offboard]]
 * [[Roles|Roles]]
 
 
