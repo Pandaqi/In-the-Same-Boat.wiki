@@ -4,9 +4,10 @@ The game isn't huge or complex by any means, but may not be entirely clear to ne
 
 **IMPORTANT:** This game is in very early development. I write this Wiki as a sort of to-do list and a way to structure the game idea. Most of the things mentioned here aren't in the game yet.
 
-These are links to the most important pages:
+These are links to the most important pages. (Also in the order you're most likely to read them.)
 * [[Gameplay Overview|Gameplay-Overview]]
 * [[Game Variants|Game-Variants]]
+* [[What's displayed on the monitor|Monitor]]
 * [[Roles|Roles]]
 * [["Onboard" vs "Offboard"|Onboard-vs-Offboard]]
 
