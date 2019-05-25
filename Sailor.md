@@ -17,6 +17,15 @@ Underneath the mast, there's a few buttons.
 
 **IDEA**: There's wind (and water currents) in the game? It can help you, but also hinder you. If you want to move against the wind, you will have to "row", and that takes a considerable amount of crewmen.
 
+**BETTER IDEA**: There's WEATHER, which includes wind and water currents (and some randomness, such as thunderbolts that might damage your ship). Weather is somewhat random, but not completely (there's less wind closer to the lands)
+* If the boat follows the (general) direction of the wind, it gains it as extra movement. (2 windspeed north, and you move north, then you move 2 extra tiles)
+* If the boat goes perpendicular, nothing happens.
+* If the boat moves against it, the movement is subtracted (which may even mean going backwards).
+
+If you want to move against the wind, you need to put crewmen to work, who will "row row row your boat" in the desired direction.
+
+_The problem?_ You don't know the situation on your current tile. Someone needs to find out the current status of the tile, but that costs resources/crewmen/an action.
+
 ## Tips & Tricks
 
 The sailor will, most of the time, use the most crewmen. You need to make sure you always have enough, and perhaps agree that the sailor takes them first.
