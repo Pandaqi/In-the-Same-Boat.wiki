@@ -6,7 +6,15 @@ The main difference between the games is the _amount of roles_, _which roles are
 
 # Beginner
 
-Lala
+**Roles:** Captain, First Mate, Cartographer, Sailor, Weapon Specialist
+
+**Number of roles:** Each ship has all 5 roles. (They are the bare minimum for a working game.) For most player counts, that means any given player only has 1 or 2 roles to attend. 
+
+**Resources:** Gold, Wood, Gun Powder, Crew
+
+**Additional notes:** In this gametype, it's all about getting to know the core roles and gameplay mechanics. The 5 roles provided are just enough to _move the ship_ and _attack others_. There's no trading yet, or providing food for your crew, or special ways to attack/defend, etc.
+
+In this variant, exploring islands, gathering lots of (different) resources, and making long-term plans aren't a big part of the game. (Roles such as the _explorer_ or _merchant_ are only introduced later.) It's all about managing the ship itself and working together.
 
 # Amateur
 
