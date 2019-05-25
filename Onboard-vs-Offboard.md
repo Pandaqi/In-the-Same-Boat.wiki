@@ -46,3 +46,7 @@ You cannot personally "die" in this game. But losing all your resources can mean
 ### Drowning man
 
 You can "swim" in the water. It's exhausting (and can be influenced by water currents), but, as stated earlier, you can't die in any way. If you swim in the water, a "help signal" is emitted on the monitor. Anyone who is interested can come for you and help you.
+
+**Yes, if your own boat has been destroyed, you can join someone else's boat**
+
+If they decline, or you don't want to join another team, you can search for your own boat. Across the map, there will be some small, abandoned ships. (Additionally, if you have the resources, you can buy an extra ship and park it somewhere in case your team ever needs it.)
