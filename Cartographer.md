@@ -2,7 +2,9 @@ The **cartographer** is responsible for exploring the map and finding useful stu
 
 ## Preparation
 
-Lala??
+The cartographer _draws a seamonster_ and _gives it a name_
+
+(Everyone I talk to adores this idea. There's something very satisfying as coming up with your own monster, and seeing it do stuff within the game. It's like your own Pokémon ... but now it eats ships.)
 
 ## Interface
 
