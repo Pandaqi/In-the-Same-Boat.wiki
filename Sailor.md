@@ -2,7 +2,11 @@ The **sailor** is responsible for the _speed_ and _agility_ of the ship.
 
 ## Preparation
 
-Lala??
+The sailor has a slider where he can choose between "crew" and "wood". 
+* If he chooses crew, he has more people to work the sails, but no chance of upgrading them any time soon.
+* If he chooses wood, the ship can quickly upgrade, but it may take time before there's enough crew.
+
+NOTE: Crew stays with you - wood doesn't. That's why the trade-off will be huge.
 
 ## Interface
 
