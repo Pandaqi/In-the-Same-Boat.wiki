@@ -5,3 +5,6 @@ This page contains a list of random ideas that don't fit anywhere yet.
 * **Mines/Traps**: right now, the only weapons are cannons. I think it'd be fun to add more weapons. One could drop a mine, which would explode the first time something enters the tile. Or one could place a trap that would "freeze" any ship going past it.
 * What do I do if a ship is destroyed? Can you buy a new ship? Do you automatically start anew, somewhere else? Are you simply out of the game? 
 
+- [ ] To do 1
+- [ ] To do 2
+
