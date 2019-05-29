@@ -16,6 +16,8 @@ The first mate has a **compass**. He can rotate it in any direction. The ship wi
 
 The ship can move diagonally, but it costs 2 movement per tile instead of 1.
 
+**IDEA:** At first, you can only rotate a certain amount per turn. (Because ships, in real life, can't just turn around and suddenly sail the other way. It takes time to rotate.) For example, if you're going North, you can (at most) change your direction to East or West. By upgrading your compass, you can rotate further, until you can (eventually) rotate 180 degrees in a single turn. (??)
+
 ## Tips & Tricks
 
 Both you and the captain don't know where the ship is. That's the job of the _cartographer_. As such, you should always be in contact with him to ensure you move in the right direction.
