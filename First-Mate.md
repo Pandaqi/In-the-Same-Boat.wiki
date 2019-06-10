@@ -6,7 +6,7 @@ The first mate needs to _draw a flag_ and _write a motto_
 
 **What's a motto?** At certain moments, this motto is displayed. For example, when you attack someone, the monitor says "X was attacked. Their attacker left a message: MOTTO" Some cliche examples are "Divide & Conquer", "Dead Men Tell No Tales", "Death is upon you!". I hope you are more creative.
 
-The flag is used in a similar way: to show who claimed an island, who was here, etc.
+**Why the flag?** The flag is a nice way of creating an identity for the ship (all players will see the flag on their interface, at all times). It's also used to show who claimed an island, who found a treasure, who attacked someone else, etc.
 
 ## Interface
 
