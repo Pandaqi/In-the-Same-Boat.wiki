@@ -1,4 +1,4 @@
-The **weapon specialist** is responsible for activating, loading and shooting the weapons on the ship.
+The **weapon specialist** is responsible for buying, upgrading and loading the weapons on the ship. The captain has the button to fire all cannons at once.
 
 (If you want this role to have a less generic name, I've come up with "gun guy", "cannon cutie" and "weapon warrior")
 
@@ -6,13 +6,53 @@ The **weapon specialist** is responsible for activating, loading and shooting th
 
 The weapon specialist determines with how many "gun powder" the ship starts. To do so, he moves a slider.
 * If he chooses more gun powder, the ship will start with less wood.
-* If he chooses less gun poweder, the ship will start with more wood.
+* If he chooses less gun powder, the ship will start with more wood.
 
 Wood is vital for upgrading and repairing parts of the ship (such as the weapons).
 
 **ALTERNATIVE IDEA**: If you start with less gun powder, you start with more cannons (or a more upgraded cannon)??
 
 ## Interface
+
+At the top, he sees a layout of the ship, with numbers on each side. This helps to quickly remind this player which cannon is on which side. (Cannon 1 is the front, Cannon 2 is the right, etc.)
+
+Underneath it is a list of all cannons (four of them, one for each side). 
+* If a cannon hasn't been bought yet, it just displays a BUY button.
+* If a cannon has been bought, it shows the current load (how many ammunition is in the cannon), a "load" button, and an "upgrade" button.
+
+## Upgrades
+
+Upgrading a cannon increases its _shooting range_ and _shooting spread_. (Note that the cost for level 1 is the cost for buying a new cannon.)
+
+The shooting range determines how many tiles a cannonball flies. The first thing it hits, within that range, will be damaged. The cannonball does not go further.
+
+The shooting spread determines at which angles you can shoot. At the start, cannons can only shoot straight ahead (spread of 0 tiles). A spread of 1 tile, means that cannonballs can also hit things that are at most one tile to the side.
+
+**Level 1** | _Cost: 10 Wood, 5 Gold, 1 Crew_ | Range = 1 tile. Spread = 0 tiles.
+
+**Level 2** | _Cost: 4 Wood_ | Range = 2 tiles. Spread = 0 tiles.
+
+**Level 3** | _Cost: 7 Wood, 1 Crew_ | Range = 2 tiles. Spread = 1 tile.
+
+**Level 4** | _Cost: 10 Wood, 5 Gold_ | Range = 3 tiles. Spread = 1 tile.
+
+**Level 5** | _Cost: 10 Wood, 5 Gold, 1 Crew_ | Range = 3 tiles. Spread = 2 tiles.
+
+**Level 6** | _Cost: 10 Wood, 10 Gold, 2 Crew_ | Range = 4 tiles. Spread = 3 tiles.
+
+(This might be too harsh. It can be very hard to hit a (moving) target with this system, and its very costly to get to a usable cannon. But we'll see.)
+
+NOTE: Spreading your shots means that cannonballs will randomly choose a direction. It's not like every cannonball duplicates itself to fly in different directions. As such, increasing spread actually HURTS if you don't have enough load, because there's a high chance you're not hitting anything.
+
+## Tips & Tricks
+
+There's two things you can do: run or fight. If your ship isn't good at running away (moving quickly and swiftly), then you need to be good at fighting. 
+
+It's your task to make sure you have enough gun powder and it is put in the right cannons (when the captain fires). You also need to communicate with the first mate, because he needs to steer the ship in the right direction for your cannons.
+
+You also need to make sure you upgrade cannons regularly, to get more range. It's hard to decide whether to buy more cannons or upgrade your current ones - pick a strategy and stick to it.
+
+## Old problems/ideas
 
 **PROBLEM**: My mind is split between multiple ideas.
 * Multiple cannons. The weapon specialist gets a "layout" of a ship, with one cannon option on each side (left/right/top/bottom). Each cannon must be loaded separately (and bought if you don't have it already)
@@ -29,13 +69,5 @@ I don't really like the idea of cannons being restricted to one side, because it
 --
 
 Whatever I decide to do, the engineer needs to be able to buy/upgrade cannons, and load them. Firing the cannons is the task of the _captain_. (If he chooses to do so, all cannons are fired at once.)
-
-## Tips & Tricks
-
-There's two things you can do: run or fight. If your ship isn't good at running away (moving quickly and swiftly), then you need to be good at fighting. 
-
-It's your task to make sure you have enough gun powder and it is put in the right cannons (when the captain fires). You also need to communicate with the first mate, because he needs to steer the ship in the right direction for your cannons.
-
-You also need to make sure you upgrade cannons regularly, to get more range. It's hard to decide whether to buy more cannons or upgrade your current ones - pick a strategy and stick to it.
 
 
