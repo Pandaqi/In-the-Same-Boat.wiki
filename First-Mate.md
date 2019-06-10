@@ -4,9 +4,7 @@ The **first mate** is responsible for steering the ship.
 
 The first mate needs to _draw a flag_ and _write a motto_
 
-_What's a motto?_ At certain moments, this motto is displayed. For example, when you attack someone, the monitor says "X was attacked. Their attacker left a message: MOTTO" 
-
-Some cliche examples are "Divide & Conquer", "Dead Men Tell No Tales", "Death is upon you!". I hope you are more creative.
+**What's a motto?** At certain moments, this motto is displayed. For example, when you attack someone, the monitor says "X was attacked. Their attacker left a message: MOTTO" Some cliche examples are "Divide & Conquer", "Dead Men Tell No Tales", "Death is upon you!". I hope you are more creative.
 
 The flag is used in a similar way: to show who claimed an island, who was here, etc.
 
@@ -14,9 +12,23 @@ The flag is used in a similar way: to show who claimed an island, who was here, 
 
 The first mate has a **compass**. He can rotate it in any direction. The ship will move in that direction next turn.
 
-The ship can move diagonally, but it costs 2 movement per tile instead of 1.
+**IDEA (in doubt about it):** The ship can move diagonally, but it costs 2 movement per tile instead of 1.
 
-**IDEA:** At first, you can only rotate a certain amount per turn. (Because ships, in real life, can't just turn around and suddenly sail the other way. It takes time to rotate.) For example, if you're going North, you can (at most) change your direction to East or West. By upgrading your compass, you can rotate further, until you can (eventually) rotate 180 degrees in a single turn. (??)
+## Upgrades
+
+The compass can be upgraded. This controls how much the ship can _rotate_ in a single turn. (In real life, a ship can't just turn 180 degrees whenever it wants.)
+
+**Level 1** | Default | Rotation is limited to 45 degree angles. (1 left, 1 right)
+
+**Level 2** | Cost: 4 Wood | Rotation is limited to 90 degree angles. (2 left, 2 right)
+
+**Level 3** | Cost: 6 Wood | No difference.
+
+**Level 4** | Cost: 8 Wood, 2 Gold | Rotation is limited to 135 degree angles. (3 left, 3 right)
+
+**Level 5** | Cost: 10 Wood, 5 Gold | No difference.
+
+**Level 6** | Cost: 10 Wood, 10 Gold | Rotation is unlimited.
 
 ## Tips & Tricks
 
