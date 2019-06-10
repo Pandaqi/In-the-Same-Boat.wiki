@@ -12,3 +12,5 @@ This page contains a list of random ideas that don't fit anywhere yet.
 
 I could go for a mix of these. Each role upgrades their own equipment ... BUT, there's a second component to every role, which is controlled from the outside. For example: the cartographer upgrades his own telescope, but another player needs to repair it (if broken), or place it somewhere else on the ship (so he can see a different area).
 
+
+**IDEA (from the Sailor role)**: You don't know the situation on your current tile (water current, wind speed, etc.). Someone needs to find out the current status of the tile, but that costs resources/crewmen/an action. (HOW? WHICH ROLE?)
