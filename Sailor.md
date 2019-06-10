@@ -6,17 +6,37 @@ The sailor has a slider where he can choose between "crew" and "wood".
 * If he chooses crew, he has more people to work the sails, but no chance of upgrading them any time soon.
 * If he chooses wood, the ship can quickly upgrade, but it may take time before there's enough crew.
 
-NOTE: Crew stays with you - wood doesn't. That's why the trade-off will be huge.
+Crew stays with you (it replenishes every turn) - wood doesn't. That's why the trade-off will be huge.
 
 ## Interface
 
-The sailor has a mast. He can move a vertical slider along this mast. The higher the slider, the bigger/higher the sails => the ship moves more tiles per turn.
+The sailor has a mast. He can move a vertical slider along this mast. The higher the slider, the bigger/higher the sails. Consequently, the ship moves more tiles per turn.
 
 A bigger sail, however, requires more crewmen to operate. If there are not enough, you can't change the sail.
 
 Underneath the sail, there's the "bottom" of the boat, with a horizontal slider. The further you move the slider (to the right), the more crewmen you allocate to "rowing the boat". Rowing always works, no matter what the weather/wind is doing, but it costs a lot of crew.
 
-**TO DO: ** You don't know the situation on your current tile. Someone needs to find out the current status of the tile, but that costs resources/crewmen/an action. (HOW? WHICH ROLE?)
+Lastly, there's an upgrade button at the bottom.
+
+## Upgrades
+
+The number and quality of sails/peddles can be upgraded.
+
+A higher number of sails/peddles means you're able to go faster every turn. Higher quality sails/peddles can withstand more damage (only useful in later variants). You still need enough crew to operate the sails/peddles, which might be the bigger issue.
+
+**Level 1** | _Default_ | #Sails = 1, #Peddles = 1. Quality = Poor.
+
+**Level 2** | _Default_ | #Sails = 2, #Peddles = 1. Quality = Poor.
+
+**Level 3** | _Default_ | #Sails = 2, #Peddles = 2. Quality = Mediocre.
+
+**Level 4** | _Default_ | #Sails = 3, #Peddles = 2. Quality = Mediocre.
+
+**Level 5** | _Default_ | #Sails = 3, #Peddles = 3. Quality = Good.
+
+**Level 6** | _Default_ | #Sails = 4, #Peddles = 3. Quality = Good.
+
+(You could go slower with the quality, but I like having a consistent 6 upgrade levels for everything.)
 
 ## Tips & Tricks
 
