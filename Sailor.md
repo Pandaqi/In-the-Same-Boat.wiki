@@ -26,17 +26,19 @@ A higher number of sails/peddles means you're able to go faster every turn. High
 
 **Level 1** | _Default_ | #Sails = 1, #Peddles = 1. Quality = Poor.
 
-**Level 2** | _Default_ | #Sails = 2, #Peddles = 1. Quality = Poor.
+**Level 2** | _Cost: 4 Wood_ | #Sails = 2, #Peddles = 1. Quality = Poor.
 
-**Level 3** | _Default_ | #Sails = 2, #Peddles = 2. Quality = Mediocre.
+**Level 3** | _Cost: 6 Wood, 1 Crew_ | #Sails = 2, #Peddles = 2. Quality = Mediocre.
 
-**Level 4** | _Default_ | #Sails = 3, #Peddles = 2. Quality = Mediocre.
+**Level 4** | _Cost: 8 Wood, 2 Crew_ | #Sails = 3, #Peddles = 2. Quality = Mediocre.
 
-**Level 5** | _Default_ | #Sails = 3, #Peddles = 3. Quality = Good.
+**Level 5** | _Cost: 10 Wood, 2 Gold, 2 Crew_ | #Sails = 3, #Peddles = 3. Quality = Good.
 
-**Level 6** | _Default_ | #Sails = 4, #Peddles = 3. Quality = Good.
+**Level 6** | _Cost: 10 Wood, 5 Gold, 3 Crew_ | #Sails = 4, #Peddles = 3. Quality = Good.
 
 (You could go slower with the quality, but I like having a consistent 6 upgrade levels for everything.)
+
+Again, using crew to upgrade something, is the only time they are removed permanently. You "hire" them for this task only. (In this case, it's rowing the boat/working the sails permanently.)
 
 ## Tips & Tricks
 
