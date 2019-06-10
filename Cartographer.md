@@ -8,17 +8,33 @@ The cartographer _draws a seamonster_ and _gives it a name_
 
 ## Interface
 
-The cartographer has a sort of "telescope" or "looking glass". They can move this around to watch different parts of the map. 
+The cartographer has a sort of "telescope" or "looking glass". They can move this around -- by swiping/sliding with their finger/mouse -- to watch different parts of the map. 
 
-_Remark_: A smartphone screen is too small to show any portion of the map. That's why you're only looking through a telescope, which you can "move around" the map. We'll see if it works.
+A smartphone screen is too small to show any portion of the map. That's why you're only looking through a telescope, zoomed in, which you can "move around" the map. 
 
-At the start of the game, they can only look within a radius of 1 tile around their ship. As you upgrade the telescope, they can look further and further. (And other fun stuff, like seeing better resources, potential dangers, etc.)
+Underneath it is an upgrade button.
 
-**QUESTION**: I'm in doubt about two different gameplay ideas:
-* Should the cartographer be able to update his telescope _himself_? (And the same for other roles, such as the sailor being able to upgrade his own sails.)
-* Or should there be one role (the _engineer_ or something) that can upgrade for everyone?
+## Upgrades
 
-I could go for a mix of these. Each role upgrades their own equipment ... BUT, there's a second component to every role, which is controlled from the outside. For example: the cartographer upgrades his own telescope, but another player needs to repair it (if broken), or place it somewhere else on the ship (so he can see a different area).
+The telescope (or "binoculars" if you want) can be upgraded. It controls the radius around your ship you can view AND what units/elements you can actually see.
+
+If the radius is 2 tiles, you can view any tile that is within a distance of 2 of your ship.
+
+**Level 1** | _Default_ | Radius = 1 tile. Visible = base land (sea and islands)
+
+**Level 2** | _Cost: 2 Wood_ | Radius = 2 tiles. Visible = base land.
+
+**Level 3** | _Cost: 5 Wood, 2 Gold _ | Radius = 2 tiles. Visible = base + harbours + AI ships.
+
+**Level 4** | _Cost: 8 Wood, 4 Gold_ | Radius = 3 tiles. Visible = base + harbours + AI ships.
+
+**Level 5** | _Cost: 10 Wood, 6 Gold, 1 Crew_ | Radius = 3 tiles. Visible = all units.
+
+**Level 6** | _Cost: 10 Wood, 10 Gold, 2 Crew_ | Radius = 4 tiles. Visible = all units.
+
+(Next levels give an even bigger radius and show "extras", such as good resources, hidden treasures, potential dangers, etc.)
+
+IMPORTANT: Upgrades that require crew, remove these from your resources PERMANENTLY. In this case, you "hire" someone to look through your amazing telescope for you, which means this person can't do other tasks anymore.
 
 ## Tips & Tricks
 
