@@ -8,16 +8,24 @@ The captain needs to _title the ship_ and _draw the ship_
 
 ## Interface
 
-As the captain reacts to outside events, his interface isn't fixed. Instead, it's a list of all things that need attending in this turn.
+Most importantly, the captain is _the only role_ that can see the basic resources on the ship (gold, crew, wood, guns).
 
-This is a list of all possible "tasks":
+As the captain reacts to outside events, the remaining portion of his interface isn't fixed. Instead, it's a "task list": a list of all things that need attending in this turn. Which tasks are available depends on the variant you're playing.
+
+### Beginner
+
 * Name an island (if you were the first to discover it)
-* Whether to explore the island
-* Whether to attack an enemy (within range), trade, or ignore.
-* Whether to allow someone on the boat
-* ..
+* Fire the guns (if enemies are nearby)
+* Trade with the harbor
 
-Underneath this list, there's a _crew list_. The captain sees all their crew members, with a button next to their name. Clicking this button will _throw this person off the ship_.
+### Amateur+
+
+* Whether to allow someone (back) on the boat 
+* Whether to explore the island
+* Whether to trade with an enemy (or AI) within range
+* 
+
+At the bottom there's a _crew list_. The captain sees all their crew members, with two buttons next to their name. The first button will _throw this person off the ship_ (involuntarily; because they defy captain's orders), the second button will _allow this person to go off the ship_ (voluntarily; mostly to explore
 
 ## Tips & Tricks
 
