@@ -24,7 +24,7 @@ If the radius is 2 tiles, you can view any tile that is within a distance of 2 o
 
 **Level 2** | _Cost: 2 Wood_ | Radius = 2 tiles. Visible = base land.
 
-**Level 3** | _Cost: 5 Wood, 2 Gold _ | Radius = 2 tiles. Visible = base + harbours + AI ships.
+**Level 3** | _Cost: 5 Wood, 2 Gold_ | Radius = 2 tiles. Visible = base + harbours + AI ships.
 
 **Level 4** | _Cost: 8 Wood, 4 Gold_ | Radius = 3 tiles. Visible = base + harbours + AI ships.
 
