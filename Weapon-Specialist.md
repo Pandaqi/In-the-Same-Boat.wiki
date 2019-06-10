@@ -18,7 +18,16 @@ At the top, he sees a layout of the ship, with numbers on each side. This helps 
 
 Underneath it is a list of all cannons (four of them, one for each side). 
 * If a cannon hasn't been bought yet, it just displays a BUY button.
-* If a cannon has been bought, it shows the current load (how many ammunition is in the cannon), a "load" button, and an "upgrade" button.
+* If a cannon has been bought, it shows the current load (how many ammunition is in the cannon), and a "load" button to provide more ammunition.
+
+At the bottom, there's the familiar _Upgrade_ button. This upgrades _all the cannons you currently have_. The cost is always the same (for a given level), regardless of the number of cannons you're upgrading.
+
+However, new cannons become more expensive, because they immediately "shoot" to your current level.
+
+**Example**: 
+* You have 2 cannons bought, 2 not bought, and you are level 2. 
+* Clicking upgrade will upgrade both your cannons to level 3. (The cost is the same as it would be if you had only 1 cannon.)
+* However, the 2 cannons you haven't bought yet, have become more expensive. Because, if you were to buy one now, it would immediately be level 3.
 
 ## Upgrades
 
