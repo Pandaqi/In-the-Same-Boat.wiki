@@ -12,13 +12,22 @@ The main difference between the games is the _amount of roles_, _which roles are
 
 **Resources:** Gold, Wood, Gun Powder, Crew
 
+**How do you get resources?** Defeating sea monsters gives you loot (gold, mostly), attacking AI ships can give you any type of resource (... if you win), and harbors provide trade deals you can accept.
+
 **Additional notes:** In this gametype, it's all about getting to know the core roles and gameplay mechanics. The 5 roles provided are just enough to _move the ship_ and _attack others_. There's no trading yet, or providing food for your crew, or special ways to attack/defend, etc.
 
 In this variant, exploring islands, gathering lots of (different) resources, and making long-term plans aren't a big part of the game. (Roles such as the _explorer_ or _merchant_ are only introduced later.) It's all about managing the ship itself and working together.
 
 # Amateur
 
-Lala
+TO DO
+
+These are the big game changing systems introduced in later variants:
+* Providing food/water for your crew
+* Going on and off the ship
+* Exploring islands (and searching for treasures in the deep sea)
+* Weather (trying to predict it and use it to your advantage, and avoiding storms)
+* More possiblities for "friendly" interactions - trading with player ships, communicating privately with them
 
 # Professional
 
