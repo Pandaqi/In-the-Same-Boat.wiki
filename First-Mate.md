@@ -18,7 +18,7 @@ The first mate has a **compass**. He can rotate it in any direction. The ship wi
 
 The compass can be upgraded. This controls how much the ship can _rotate_ in a single turn. (In real life, a ship can't just turn 180 degrees whenever it wants.)
 
-**Level 1** | _Default _| Rotation is limited to 45 degree angles. (1 left, 1 right)
+**Level 1** | _Default_ | Rotation is limited to 45 degree angles. (1 left, 1 right)
 
 **Level 2** | _Cost: 4 Wood_ | Rotation is limited to 90 degree angles. (2 left, 2 right)
 
