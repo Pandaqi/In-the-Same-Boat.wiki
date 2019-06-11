@@ -8,6 +8,10 @@ These are links to the most important pages. (Also in the order you're most like
 * [[Gameplay Overview|Gameplay-Overview]]
 * [[Game Variants|Game-Variants]]
 * [[What's displayed on the monitor|Monitor]]
+  * [[Resources|Resources]]
+  * [[Docks|Docks]]
+  * [[AI Ships|AI-Ships]]
+  * [[Sea monsters|Sea-monsters]]
 * [[Roles|Roles]]
 * [["Onboard" vs "Offboard"|Onboard-vs-Offboard]]
 
