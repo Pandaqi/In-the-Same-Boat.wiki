@@ -8,7 +8,11 @@ The captain needs to _title the ship_ and _draw the ship_
 
 ## Interface
 
-Most importantly, the captain is _the only role_ that can see the basic resources on the ship (gold, crew, wood, guns).
+Most importantly, the captain is _the only role_ that can see the **basic resources** on the ship (gold, crew, wood, guns).
+
+Additionally, the captain receives **updates/error messages** from the other player's actions. For example, if someone did an upgrade, the captain's resource bar is automatically updated (though there is a small delay, because _internet_). If this upgrade was succesful, the captain gets no additional message. But if it was unsuccesful, e.g. because of insufficient resources, the captain is the person that gets an ERROR message. 
+
+These error messages can be clicked away (and will disappear naturally over time??)
 
 As the captain reacts to outside events, the remaining portion of his interface isn't fixed. Instead, it's a "task list": a list of all things that need attending in this turn. Which tasks are available depends on the variant you're playing.
 
