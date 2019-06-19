@@ -1,10 +1,10 @@
-The **weapon specialist** is responsible for buying, upgrading and loading the weapons on the ship. The captain has the button to fire all cannons at once.
+The **cannoneer** is responsible for buying, upgrading and loading the weapons on the ship. The captain has the button to fire all cannons at once.
 
-(If you want this role to have a less generic name, I've come up with "gun guy", "cannon cutie" and "weapon warrior")
+(First, this role was called the "weapon specialist". I already thought that sounded wrong. I came up with less generic names, like "gun guy", "cannon cutie" and "weapon warrior". But I think "cannoneer" is the best, as it immediately describes what the roles does, AND it is shorter.)
 
 ## Preparation
 
-The weapon specialist determines with how many "gun powder" the ship starts. To do so, he moves a slider.
+The cannoneer determines with how many "gun powder" the ship starts. To do so, he moves a slider.
 * If he chooses more gun powder, the ship will start with less wood.
 * If he chooses less gun powder, the ship will start with more wood.
 
