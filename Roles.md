@@ -6,7 +6,7 @@ This page contains a list of all in-game roles.
 * [[First Mate|First-Mate]]
 * [[Cartographer|Cartographer]]
 * [[Sailor|Sailor]]
-* [[Weapon Specialist|Weapon-Specialist]]
+* [[Cannoneer|Cannoneer]]
 
 ## Amateur roles
 
