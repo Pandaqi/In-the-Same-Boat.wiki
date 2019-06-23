@@ -23,6 +23,23 @@ Very generally, this is the algorithm:
 * Place objects in the world, based on the timeline
 * Distribute clues/hints/treasures throughout the world, based on the timeline
 
+# When is the timeline complete?
+
+We can only stop the timeline once we have enough to create a working game. This means:
+
+* All player groups need to be in the world. 
+* All monsters need to be in the world.
+* There needs to be X number of docks/cities/landmarks. (Probably an average ratio like "1 dock per island". This could still mean that certain islands have like 10 docks, and others have nothing.)
+* There need to be thrice as many treasures as there are players. This way, anyone has a shot at winning the game, at any time, regardless of how many treasures other players have already found.
+* At least X years have been simulated. (It could be that we have enough information after only a few "months" on the timeline. If we stop immediately, the world would probably be too young and not so diverse/interesting.)
+
+There is a slight chance that it takes a LOOOONG time to reach these goals. If we're unlucky, all requirements might be met _except for one_, and it takes thousands of timeline steps to get the requirement.
+
+There are several ways to soften this problem:
+* Manipulate probabilities. If we don't have enough treasures yet, but we do have enough docks, guess what we're most likely to create?
+* Check if it takes "too long" between events. If so, force the event (disregarding anything else), or lower the requirements. (If we're just one treasure short, and we haven't gotten the treasure in 100 years, well, let's just play the game with one fewer treasure.)
+* Create a certain randomness in the conditions. This will also increase the amount of different timelines we can get, without losing anything important. (I mean, who cares if we have just too much or too little of a certain thing?)
+
 # Where the magic happens
 
 There are two areas that require the most work. These need to be handcrafted, based on what I know about good storytelling, and require the most diversity/flexibility.
