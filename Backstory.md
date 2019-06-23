@@ -40,6 +40,41 @@ There are several ways to soften this problem:
 * Check if it takes "too long" between events. If so, force the event (disregarding anything else), or lower the requirements. (If we're just one treasure short, and we haven't gotten the treasure in 100 years, well, let's just play the game with one fewer treasure.)
 * Create a certain randomness in the conditions. This will also increase the amount of different timelines we can get, without losing anything important. (I mean, who cares if we have just too much or too little of a certain thing?)
 
+# Implementation
+
+In a large dictionary, I store all events. Events are categorized into two lists: MAIN_EVENTS and SUB_EVENTS. 
+
+Each event consists of the following properties:
+
+* A unique ID (name/type)
+* List of events that might come after it, by ID
+* Conditions that need to be met
+
+**Example:** 
+* Event = "join war"
+* List of subsequent events = "increase army", "join battle", "pledge support", etc.
+* Conditions that need to be met = bad relationship with enemy OR an inciting incidence (e.g. enemy destroys one of your docks)
+
+This is how these events are used:
+
+* As we step through the timeline, whenever a new event happens, all possible subsequent events are saved. 
+* Every step (after that), there's a certain probability of picking one of those possible events. 
+* Once an event is chosen, all other possible events are discarded, and this cycle starts again.
+
+Most events increase the number of possibilities. Only "ending" events, like the end of a war or the end of a terrifying pirate, will remove many possibilities.
+
+**IDEA:** Now it's just random (you're equally likely to end a war with a battle as with diplomacy, regardless of the situation). This works fine; well enough for this type of game.
+
+In the future, I might want a _neural network_ to choose the events. I can train neural networks against themselves, letting them evolve (using nn evolution algorithm), and after a while pick the best set of neural networks.
+
+In this case, a neural network would do the following:
+
+* Get a bunch of inputs (the current state of the world and events that have already happened)
+* Go through some neurons/hidden layers
+* Output a _probability_ for taking each possible action. The _allowed action_ with the _highest probability_, will be chosen.
+
+I'm reasonably sure this should work :p 
+
 # Where the magic happens
 
 There are two areas that require the most work. These need to be handcrafted, based on what I know about good storytelling, and require the most diversity/flexibility.
