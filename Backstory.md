@@ -1,0 +1,125 @@
+In order to create a lively, realistic, interesting game world, the server actually generates a **backstory**.
+
+Everything in the world, from docks, to cities, to resources, to monsters, has a _reason_ to be there. That reason is known to the computer and can be discovered by the players (during the game). 
+
+Generating a single backstory is easy. Generating a backstory in which everything is _connected_ (like, you know, real life) is the real challenge.
+
+This page will explain the ideas and algorithms used for generating the "history" of the world.
+
+# The main idea
+
+This algorithm creates a _timeline_. It starts at time = 0, and then takes step after step, letting history play out, until it reaches a certain end condition.
+
+Very generally, this is the algorithm:
+
+* Initialize empty game world; set time = 0
+* As long as we haven't reached the end ...
+  * Take another step (time + 1)
+  * Check current situations going on in the world, and whether they should change/end/have an influence
+  * If nothing's going on, generate a new event (with a certain probability)
+  * Check if the timeline is complete
+* Save the timeline 
+  * Use the 5 "w"s: what happened, who was involved, where did it happen, when did it happen, and WHY did it happen.
+* Place objects in the world, based on the timeline
+* Distribute clues/hints/treasures throughout the world, based on the timeline
+
+# Where the magic happens
+
+There are two areas that require the most work. These need to be handcrafted, based on what I know about good storytelling, and require the most diversity/flexibility.
+
+Those areas are:
+* Generating events. (One obvious example would be "start a war". However, there's many things attached to such an event. There must be a REASON to start the war, we must save WHO is involved, we must generate a few large battles in the future, etc.)
+* Distributing clues/treasures throughout the world. (If we know a treasure is on location A7, we can't just give that information to the player. We must generate 5 or 10 "vague hints" to this location and give those to the player. Example: "Oh yeah, I heard of Blackbeard's treasure. People think it should be somewhere south of this island.")
+
+Below I will explain how I implemented these features and what they can do (and CAN'T do).
+
+# Generating events
+
+There are main events and sub events. Once a main event has started, its sub events will take place over time, until the main event ends.
+
+This keeps the code and algorithm much cleaner than if I just made all events equal.
+
+**Example**: "war" is a main event. This makes sense intuitively: a war is a big deal and takes a long period of time. Posible sub events of a war are "(large) battles", "gathering an army", "taking control of something/someone", "betrayal", "finding allies", "diplomacy", etc.
+
+## Main Events
+
+A main event does not always need precedent (a reason for happening), but does always change the dynamic/state of the world permanently.
+
+**Example**: a new group of people can suddenly enter the world (because they discovered the islands). From that point on, there's an extra group in the world with wants/needs/conflict, drastically changing history.
+
+Each event comes as a twin: "start" and "end". A war can break out, but will also end. An important pirate can be born, but will also die. This makes saving and using the timeline later on much easier.
+
+This is a list of all main events:
+* War breaks out
+* A new group enters the world
+* A new monster enters the world
+* An important person (usually a pirate) enters the world
+* An important person dies
+* A great ship is destroyed (and/or sinks)
+* A new city is founded
+* A new dock is founded
+* Another landmark or construction (like a gate/bridge) is built or discovered
+* Territory is taken into control (forcefully or not)
+* Something important/great is destroyed
+* A (trade) route is discovered or established
+* A new resource is discovered, being cultivated, or dies out.
+* (A resource scarcity breaks out, making prices jump up, and making players start with LESS of that resource?)
+
+LALA TO DO
+
+IDEA: After a battle, much loot is taken. This event is often followed with pirates burying a treasure.
+
+IDEA: Pirates (or important people) don't need to be dead at the start of the game, of course. It's much more interesting if they can actually be found and perhaps battled.
+
+## Sub Events
+
+A main event can have many different reasons or ways it will play out. For each of the possibilities I have a sub event. 
+
+(Note that with "possibilities" I mean variations that I find most appealing and most universal. I could create a sub event about a pirate's wife poisening him because she has a mental illness which she inherited from her great grandfather ... but that's too detailed and will not help the game.)
+
+LALA
+
+TO DO
+
+# Distributing Information
+
+There's two parts to distributing information.
+
+The first is actually generating all the necessary information. If a pirate has buried a treasure somewhere, we need to generate a little more information about the event. For example, we could check if the treasure is in deep water or undeep water. Or, if the treasure is within 10 tiles of a dock. Or, whose treasure it is.
+
+The second is placing this information all over the world. There are several ways to get information, and all of these need to have _something_. Essentially, I need to generate exactly enough information to fill all the "clue locations" in the world.
+
+## Generating Clues
+
+Lala
+
+TO DO
+
+## Distributing Clues
+
+These are the locations where clues can be found:
+* Docks
+* Cities
+* Other ships
+* Caves / landmarks / shipwrecks (anything you can "explore")
+* Inside another treasure
+
+Once all locations are established, we count how many spots we have: call this LOCATIONS.
+
+We also count how many bits of information we've available: call this CLUES.
+
+If CLUES >= LOCATIONS, there's no problem. We can place multiple clues at a single location. We can also remove clues that aren't essential, but rather add some extra flavor/backstory to the game. (For example, the origins of a monster are nice to know, but don't really impact gameplay.)
+
+If CLUES < LOCATIONS, there's a slight problem. We could just allow some locations to have no information at all, but if that happens too often, the experience becomes frustrating (and people might just stop looking/asking). We want CLUES ~= LOCATIONS. So, we need to generate more clues. Treasures might get a few more clues, and otherwise we need to add those flavor bits on purpose.
+
+(Alternatively, we could reduce the number of locations, but that might be problematic. We've created this huge entangled backstory - we can't just destroy 10 cities.)
+
+Instead, we can keep track of the CLUES and LOCATIONS value during generation, to ensure they will approximately line up at the end. If we see that we already have too many locations, the algorithm might favor a different event, or simply destroying one of the locations.
+
+_What does it mean to "put" a clue at a location?_ That location saves the clue as a small piece of text. Once a player reaches the location AND explores it, the piece of text is sent to his/her device and displayed. 
+
+(In the case of cities, "exploring" means "asking around for rumours/clues". These cases will receive a slightly different text, to enrich the experience. In a city, people might say "Yeah yeah, I did hear about that ship, _Blackbeard's Revenge_, sinking near the dock." When you explore a deep sea shipwreck, you will get something like "You found an old chest, hidden behind a pile of wood. Inside it was a note, reading: _blabla_")
+
+
+
+
